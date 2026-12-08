@@ -171,7 +171,10 @@ section{position:relative}
 .robb{background:var(--paper);color:var(--ink);overflow:hidden}
 .robb .eyebrow{color:var(--burgundy)}
 .robb-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,110px);align-items:start}
-.robb-side{position:sticky;top:120px}
+.robb-side{position:static}
+.robb .copy{position:sticky;top:120px}
+.robb-photo{margin:0 0 18px;border-radius:10px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(128,20,35,.45)}
+.robb-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
 .robb-card{background:var(--ink);color:#fff;border-radius:10px;padding:44px;position:relative;overflow:hidden;isolation:isolate}
 .robb-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 85% 0%,rgba(163,24,45,.7),transparent 55%)}
 .robb-card img.ic{position:absolute;right:-60px;bottom:-60px;width:280px;opacity:.07;z-index:-1}
@@ -272,7 +275,7 @@ footer ul a:hover{color:var(--burgundy)}
 .contact .bg{display:none}
 .contact-card{display:grid;grid-template-columns:.95fr 1.05fr;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 50px 100px -40px rgba(128,20,35,.5);border:1px solid rgba(0,0,0,.06)}
 .contact-side{position:relative;color:#fff;display:flex;isolation:isolate;min-height:640px;overflow:hidden}
-.side-img{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:60% center;transform:scale(1.04);animation:kenburns 26s ease-in-out infinite alternate}
+.side-img{filter:brightness(.5) contrast(1.1);position:absolute;inset:0;z-index:-2;background-size:cover;background-position:60% center;transform:scale(1.04);animation:kenburns 26s ease-in-out infinite alternate}
 .contact-side::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(26,5,9,.25) 0%,rgba(74,12,22,.45) 55%,rgba(26,5,9,.88) 100%)}
 .side-in{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:flex-end;gap:0;width:100%}
 .contact .side-in .eyebrow{color:#ff8fa3;margin-bottom:auto}
@@ -307,7 +310,8 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
   .pillars{grid-template-columns:repeat(2,1fr)}
   .intro-grid,.robb-grid{grid-template-columns:1fr}
   .cards{grid-template-columns:1fr;gap:56px}
-  .robb-side{position:static}
+  .robb .copy{position:static}
+  .robb-photo{max-width:560px}
   .frame{aspect-ratio:16/11}
   .nav ul{position:fixed;inset:0;background:rgba(11,11,13,.97);flex-direction:column;justify-content:center;align-items:center;gap:30px;opacity:0;pointer-events:none;transition:opacity .4s}
   .nav ul.open{opacity:1;pointer-events:auto}
@@ -428,7 +432,7 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
       <div class="cta-row rv" style="--d:.35s"><a href="#approach" class="btn btn-ghost magnetic">Our approach <span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a></div>
     </div>
     <div class="frame reveal-clip" id="frame1">
-      <img src="assets/gold-glass.jpg" alt="Professional checking her phone in front of a glass tower" loading="lazy" data-parallax="0.08">
+      <img src="assets/office-glass.jpg" alt="Sunlit glass office corridor with colleagues walking" loading="lazy" data-parallax="0.08">
     </div>
   </div>
 </section>
@@ -464,9 +468,10 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
 <section class="robb pad" id="robb">
   <div class="wrap robb-grid">
     <aside class="robb-side rv">
+      <figure class="robb-photo"><img src="assets/robb.jpg" alt="Portrait of Robb" width="1100" height="1654" loading="lazy"></figure>
       <div class="robb-card">
         <img class="ic" src="assets/icon-white.png" alt="" aria-hidden="true">
-        <div class="big-num"><span id="count" data-to="25">0</span></div>
+        <div class="big-num"><span id="count" data-to="30">0</span></div>
         <div class="lbl">Years of leadership &amp; entrepreneurial experience</div>
         <div class="chips">
           <span>Private equity firms</span><span>Corporations</span><span>Sovereigns</span><span>High-net worth individuals</span><span>Family offices</span><span>Pension funds</span>
@@ -475,7 +480,7 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
     </aside>
     <div class="copy">
     <h2 class="rv" style="--d:.1s">Meet Robb</h2>
-      <p class="rv" style="--d:.15s">Robb brings 25 years of significant and substantive leadership and entrepreneurial experience in building and leading investment, advisory, and technology firms in the U.S. and abroad. An outstanding communicator, Robb is adept at originating and developing powerful relationships with private equity firms, corporations, sovereigns, high-net worth individuals, family offices and pension funds. He has a proven track record securing new business, raising capital, obtaining sustainable revenue streams, restructuring businesses, driving profitability and managing clients. Robb has extensive expertise advising corporations and investors on hedge funds, emerging market risk, geopolitical issues and anti-corruption matters.</p>
+      <p class="rv" style="--d:.15s">Robb brings 30 years of significant and substantive leadership and entrepreneurial experience in building and leading investment, advisory, and technology firms in the U.S. and abroad. An outstanding communicator, Robb is adept at originating and developing powerful relationships with private equity firms, corporations, sovereigns, high-net worth individuals, family offices and pension funds. He has a proven track record securing new business, raising capital, obtaining sustainable revenue streams, restructuring businesses, driving profitability and managing clients. Robb has extensive expertise advising corporations and investors on hedge funds, emerging market risk, geopolitical issues and anti-corruption matters.</p>
       <a href="#contact" class="btn btn-ghost magnetic rv" style="--d:.25s">Speak with Robb <span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
     </div>
   </div>
@@ -491,11 +496,10 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
 
 <!-- CONTACT -->
 <section class="contact pad" id="contact">
-  <div class="bg" data-parallax="0.12"></div>
   <div class="wrap">
     <div class="contact-card rv">
       <div class="contact-side">
-        <div class="side-img" style="background-image:url(assets/skyline.jpg)"></div>
+        <div class="side-img" style="background-image:url(assets/tower-mist.jpg)"></div>
         <div class="side-in">
           <span class="eyebrow">Contact</span>
           <h2>Building value for discerning investors</h2>
