@@ -137,7 +137,8 @@ section{position:relative}
 .intro h2{font-size:clamp(2.5rem,5.4vw,4.8rem);line-height:1.05;margin:22px 0 30px}
 .intro p{color:rgba(255,255,255,.78);font-size:1.08rem;margin-bottom:22px}
 .intro p:last-of-type{margin-bottom:0}
-.frame{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.frame{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.red{color:var(--burgundy)}
 .frame img{width:100%;height:118%;object-fit:cover;will-change:transform}
 .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,transparent 40%,rgba(128,20,35,.55))}
 .frame-tag{position:absolute;left:0;bottom:0;z-index:2;background:var(--burgundy);padding:16px 26px;font-family:var(--display);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase}
@@ -275,7 +276,7 @@ footer ul a:hover{color:var(--burgundy)}
 .contact .bg{display:none}
 .contact-card{display:grid;grid-template-columns:.95fr 1.05fr;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 50px 100px -40px rgba(128,20,35,.5);border:1px solid rgba(0,0,0,.06)}
 .contact-side{position:relative;color:#fff;display:flex;isolation:isolate;min-height:640px;overflow:hidden}
-.side-img{filter:brightness(.5) contrast(1.1);position:absolute;inset:0;z-index:-2;background-size:cover;background-position:60% center;transform:scale(1.04);animation:kenburns 26s ease-in-out infinite alternate}
+.side-img{filter:brightness(.62);position:absolute;inset:0;z-index:-2;background-size:cover;background-position:60% center;transform:scale(1.04);animation:kenburns 26s ease-in-out infinite alternate}
 .contact-side::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(26,5,9,.25) 0%,rgba(74,12,22,.45) 55%,rgba(26,5,9,.88) 100%)}
 .side-in{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:flex-end;gap:0;width:100%}
 .contact .side-in .eyebrow{color:#ff8fa3;margin-bottom:auto}
@@ -426,7 +427,7 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
 <section class="intro pad">
   <div class="wrap intro-grid">
     <div>
-    <h2 class="rv" style="--d:.1s">A boutique advisory firm that works entrepreneurially.</h2>
+    <h2 class="rv" style="--d:.1s">A boutique advisory firm that works <span class="red">entrepreneurially.</span></h2>
       <p class="rv" style="--d:.15s">We are a boutique advisory firm that works entrepreneurially. Our mission statement is fluid, bespoke, we adapt and tailor our offerings for each of you, to build on your successes and tackle your most strategic challenges.</p>
       <p class="rv" style="--d:.25s">We’ve spent our careers navigating the intersection of business and geopolitics, living and working in emerging markets, partnering with the most sophisticated global investors, leading fortune 200 companies, and emerging family offices to solve problems, originate opportunities, grow assets and preserve wealth.</p>
       <div class="cta-row rv" style="--d:.35s"><a href="#approach" class="btn btn-ghost magnetic">Our approach <span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a></div>
@@ -499,7 +500,7 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
   <div class="wrap">
     <div class="contact-card rv">
       <div class="contact-side">
-        <div class="side-img" style="background-image:url(assets/tower-mist.jpg)"></div>
+        <div class="side-img" style="background-image:url(assets/contact-sky.jpg)"></div>
         <div class="side-in">
           <span class="eyebrow">Contact</span>
           <h2>Building value for discerning investors</h2>
