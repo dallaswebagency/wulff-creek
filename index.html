@@ -410,7 +410,7 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
   <div class="wrap">
     <div class="pitch-grid">
       <div>
-        <p class="pitch-text" id="pitchText">Our clients trust us with their most important strategic challenges. We partner with discerning investors to grow assets, expand networks, capture emerging opportunities and preserve wealth.</p>
+        <p class="pitch-text" id="pitchText">We work alongside investors to navigate complexity, identify meaningful opportunities and make thoughtful decisions that strengthen portfolios and build lasting value.</p>
         <a href="#contact" class="btn btn-primary magnetic rv">Start a conversation <span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
       </div>
       <div class="pillars">
@@ -470,14 +470,6 @@ footer ul.contact-list a:hover i{background:var(--burgundy);color:#fff}
   <div class="wrap robb-grid">
     <aside class="robb-side rv">
       <figure class="robb-photo"><img src="assets/robb.jpg" alt="Portrait of Robb" width="1100" height="1654" loading="lazy"></figure>
-      <div class="robb-card">
-        <img class="ic" src="assets/icon-white.png" alt="" aria-hidden="true">
-        <div class="big-num"><span id="count" data-to="30">0</span></div>
-        <div class="lbl">Years of leadership &amp; entrepreneurial experience</div>
-        <div class="chips">
-          <span>Private equity firms</span><span>Corporations</span><span>Sovereigns</span><span>High-net worth individuals</span><span>Family offices</span><span>Pension funds</span>
-        </div>
-      </div>
     </aside>
     <div class="copy">
     <h2 class="rv" style="--d:.1s">Meet Robb</h2>
@@ -625,7 +617,7 @@ const h1=$('#heroTitle');
 })();
 
 /* pitch word-by-word highlight on scroll */
-const pt=$('#pitchText'),hl=['grow assets,','expand networks,','capture emerging opportunities','preserve wealth.'];
+const pt=$('#pitchText'),hl=['navigate complexity,','meaningful opportunities','lasting value.'];
 const txt=pt.textContent;pt.textContent='';
 const words2=txt.split(' ');const spans=words2.map((w,i)=>{const s=document.createElement('span');s.className='w';s.textContent=w;pt.append(s,' ');return s});
 const joined=words2.join(' ').toLowerCase();
@@ -634,13 +626,6 @@ function pitch(){
   const r=pt.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.25)));
   const on=Math.round(p*spans.length*1.15);spans.forEach((s,i)=>s.classList.toggle('on',i<on||reduce));
 }
-
-/* counter */
-const c=$('#count');
-new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();
-  if(reduce){c.textContent=c.dataset.to;return}
-  const to=+c.dataset.to,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1800);c.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)
-}),{threshold:.5}).observe(c);
 
 /* magnetic buttons */
 if(!reduce&&matchMedia('(pointer:fine)').matches){
